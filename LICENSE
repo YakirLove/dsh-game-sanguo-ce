@@ -1,0 +1,41 @@
+《三国策》免费游玩许可
+Copyright © 2026 Yakir (YakirLove)
+
+玩家可以免费获取本游戏，并为个人、非商业游玩而下载、安装、运行游戏以及保存游玩进度。你可以分享官方游戏页的链接。
+
+作者授权 GitHub、npm、DSH 游戏商店及其分发服务为提供本次正式发布而托管、缓存和分发原样的发布副本，并展示所附商店素材。
+
+本许可适用于作者在本发布副本中提供的原创代码、美术、音频、文案与商店素材。修改、另行分发、商用及其他利用须另获作者许可。法律规定的权利及第三方组件各自的许可证继续适用。
+
+Sanguo Ce — Free Play License
+Copyright © 2026 Yakir (YakirLove)
+
+Players may obtain this game at no charge, download, install and run it for personal, non-commercial play, and save their progress. Players may share links to the official game page.
+
+The author permits GitHub, npm, the DSH Game Store and their delivery services to host, cache and distribute the unmodified official release and display its accompanying store materials for this release.
+
+This license covers the author's original code, artwork, audio, text and store materials in this release. Modification, separate redistribution, commercial use and other uses require the author's separate permission. Rights provided by law and existing third-party licenses continue to apply.
+
+Third-party notice
+
+The Vite module preload helper bundled in game/assets is licensed under the following MIT License.
+
+Copyright (c) 2019-present, VoidZero Inc. and Vite contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

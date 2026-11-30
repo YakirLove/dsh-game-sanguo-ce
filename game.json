@@ -1,0 +1,58 @@
+{
+  "spec": 1,
+  "id": "sanguo-ce",
+  "name": {
+    "en": "Sanguo Ce",
+    "zh": "三国策"
+  },
+  "summary": {
+    "en": "Command Wei, Shu or Wu and unite 36 cities in a turn-based campaign.",
+    "zh": "从魏、蜀、吴中择一方起兵，每月给武将派令，争夺天下三十六城。"
+  },
+  "author": {
+    "name": "Yakir",
+    "url": "https://github.com/YakirLove"
+  },
+  "entry": "game/index.html",
+  "icon": "store/icon.png",
+  "cover": "store/cover.jpg",
+  "screenshots": [
+    {
+      "src": "store/map.jpg",
+      "caption": {
+        "en": "Survey city loyalties and plan your next march.",
+        "zh": "在天下图查看各城归属，决定下一步向哪里出兵。"
+      }
+    },
+    {
+      "src": "store/city.jpg",
+      "caption": {
+        "en": "Enter Xinye to manage supplies and your garrison.",
+        "zh": "进入新野，查看城内的钱粮与守军。"
+      }
+    }
+  ],
+  "about": {
+    "en": "store/about.en.md",
+    "zh": "store/about.zh.md"
+  },
+  "languages": [
+    "zh-CN"
+  ],
+  "controls": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "players": {
+    "min": 1,
+    "max": 1
+  },
+  "content": {
+    "rating": "teen",
+    "notes": {
+      "en": "Historical warfare, battlefield losses and the deaths of officers are described in text.",
+      "zh": "涉及历史战争，战报以文字描述兵员伤亡与武将阵亡。"
+    }
+  }
+}

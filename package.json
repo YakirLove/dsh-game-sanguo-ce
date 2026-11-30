@@ -1,0 +1,32 @@
+{
+  "name": "dsh-game-sanguo-ce",
+  "version": "1.0.0",
+  "description": "A turn-based Three Kingdoms strategy game across 36 cities.",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Yakir",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YakirLove/dsh-game-sanguo-ce.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-game",
+    "deepseek-harness",
+    "game"
+  ],
+  "icon": "./store/icon.png",
+  "files": [
+    "game",
+    "store",
+    "game.json",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGame": "./game.json"
+}

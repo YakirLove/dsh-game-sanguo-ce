@@ -1,0 +1,177 @@
+.world-city-overview {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  container-type: inline-size;
+  overflow: hidden;
+  background: #2b2118;
+  color: #f2dfb9;
+}
+
+.world-city-heading {
+  padding: .75rem .78rem .62rem;
+  background: linear-gradient(180deg, #483421, #362719);
+  border-bottom: 1px solid #846442;
+}
+
+.world-city-heading > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .4rem;
+}
+
+.world-city-heading h2 {
+  font: 800 1.4rem/1.15 var(--serif);
+  color: #f6d294;
+  margin: 0;
+}
+
+.world-city-heading span,
+.world-city-heading p {
+  color: #d0b891;
+  font-size: .86rem;
+}
+
+.world-city-heading p { margin: .34rem 0 0; }
+
+.world-city-list {
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-color: #91714b #2b2118;
+  scrollbar-gutter: stable;
+}
+
+.world-city-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) repeat(2, minmax(0, .8fr)) minmax(0, .5fr) .55rem;
+  align-items: center;
+  gap: .28rem;
+  padding-inline: .63rem;
+}
+
+.world-city-columns > :nth-child(n + 2) { text-align: right; }
+
+.world-city-column-head {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  min-height: 1.85rem;
+  font-size: .86rem;
+  font-weight: 700;
+  color: #f3d29c;
+  background: #3b2b1e;
+  border-bottom: 1px solid #735536;
+}
+
+.world-city-group h3 {
+  margin: 0;
+  padding: .35rem .63rem .27rem;
+  background: #302419;
+  border-block-end: 1px solid #59432d;
+  color: #d8b784;
+  font: 650 .86rem/1.12 var(--serif);
+}
+
+.world-city-row {
+  width: 100%;
+  min-height: 2.82rem;
+  padding-block: .28rem;
+  margin: 0;
+  border: 0;
+  border-bottom: 1px solid #5a432d;
+  border-radius: 0;
+  background: #2b2118;
+  text-align: left;
+  color: #f4dfb8;
+  font-size: .94rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.world-city-row:hover { background: #443321; }
+.world-city-row:focus-visible { outline-offset: -2px; }
+.world-city-row[aria-current='true'] { background: #493522; box-shadow: inset 3px 0 #d5ac68; }
+.world-city-row[aria-current='true']:hover { background: #554027; }
+
+.world-city-identity {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+  gap: .24rem;
+}
+
+.world-city-identity strong { font-size: 1rem; }
+.world-city-identity small { color: #dbc39c; font-size: .86rem; }
+.world-city-identity small > span { white-space: nowrap; }
+.world-city-identity i {
+  display: inline-block;
+  inline-size: .44rem;
+  block-size: .44rem;
+  margin-inline-end: .28rem;
+  border: 1px solid #eacb94ad;
+  background: var(--city-allegiance);
+}
+
+.world-city-enter { color: #daa96b; font-size: 1.1rem; }
+.world-city-row [data-world-figure] { overflow-wrap: anywhere; }
+.world-city-row [data-world-figure] small { display: none; }
+.world-city-row [data-world-figure] .world-city-morale { display: block; color: #dbc39c; white-space: nowrap; }
+
+@container (max-width: 17rem) {
+  .world-city-column-head { display: none; }
+  .world-city-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) .55rem;
+    gap: .42rem .28rem;
+    padding-block: .45rem;
+  }
+  .world-city-identity { grid-column: 1 / -1; }
+  .world-city-columns [data-world-figure] { text-align: left; }
+  .world-city-row [data-world-figure] small {
+    display: block;
+    color: #dbc39c;
+    font-size: .86rem;
+  }
+}
+
+.world-city-figure-description {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.world-city-marker-figures {
+  display: flex;
+  position: absolute;
+  left: var(--label-x);
+  top: var(--label-y);
+  width: max-content;
+  gap: .28rem;
+  font-size: .86rem;
+  font-weight: 700;
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  pointer-events: none;
+  padding: .22rem .26rem;
+  color: #f9e7bd;
+  background: #222016f5;
+  border: 1px solid #8e7951;
+}
+
+.map-summary-figures { display: flex; flex-wrap: wrap; gap: .16rem .5rem; }
+.map-summary-figures > span { white-space: nowrap; }
+.world-city-marker-figures small,
+.map-summary-figures small { margin-inline-end: .18rem; font-size: inherit; color: #dec492; }
+
+@media (max-width: 820px) {
+  .world-city-overview { min-height: 0; }
+  .world-city-list { max-height: min(58svh, 31rem); }
+  .world-city-row { min-height: 44px; }
+}

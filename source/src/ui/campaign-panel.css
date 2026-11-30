@@ -1,0 +1,131 @@
+/* The dispatch and receipt sit in the same visual layer as the campaign map. */
+.campaign-receipt {
+  min-width: 0;
+  padding: .52rem .72rem;
+  border: 1px solid #88633d;
+  border-left: .22rem solid #cba368;
+  color: #f4dfba;
+  background: #33261a;
+}
+.city-interior-inner > .campaign-receipt { margin-block-end: .66rem; }
+.map-frame:has(> .campaign-receipt) { grid-template-rows: auto auto minmax(0, 1fr) auto; }
+.map-frame:has(> .campaign-waves) { grid-template-rows: auto minmax(0, 1fr) auto auto; }
+.map-frame:has(> .campaign-receipt):has(> .campaign-waves) { grid-template-rows: auto auto minmax(0, 1fr) auto auto; }
+.map-frame > .campaign-receipt { border-block: 0; }
+.campaign-receipt-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem .7rem;
+  align-items: center;
+}
+.campaign-receipt-bar > strong {
+  font-family: var(--serif);
+  color: #fedaa0;
+  white-space: nowrap;
+}
+.campaign-receipt-lead { flex: 1 1 16rem; min-width: 0; display: flex; flex-wrap: wrap; gap: .12rem .56rem; align-items: baseline; }
+.campaign-receipt-lead span, .campaign-receipt-line span { font-size: .86rem; }
+.campaign-receipt-actions, .campaign-receipt-tabs, .campaign-roster-tools, .campaign-postures, .campaign-staffing > div {
+  display: flex;
+  gap: .25rem .45rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.campaign-receipt-detail { display: grid; gap: .45rem; margin-block-start: .5rem; }
+.campaign-receipt-tabs { overflow-x: auto; flex-wrap: nowrap; }
+.campaign-receipt-tabs button { flex: none; }
+.campaign-receipt-tabs button[aria-pressed="true"], .campaign-roster-tools button[aria-pressed="true"],
+.campaign-postures button[aria-pressed="true"]:enabled {
+  color: #271b10;
+  background: #e5bd7d;
+  border-color: #f8d3a0;
+}
+.campaign-receipt-tabs small { font-size: .75rem; }
+.campaign-receipt-lines { display: grid; gap: 1px; max-height: 9.5rem; overflow: auto; scrollbar-color: #957344 #3b2f22; }
+.campaign-receipt-line {
+  padding: .3rem .38rem;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .15rem .55rem;
+  background: #20171078;
+}
+.campaign-receipt-line b { flex: 1 1 10rem; }
+.campaign-receipt-line button { margin-inline-start: auto; }
+.campaign-receipt-line small { color: #d9bd90; font-weight: 500; }
+.campaign-retreat { color: #ffa99a; font-size: .87rem; }
+p.campaign-retreat { margin-block: .3rem 0; }
+.campaign-waves {
+  padding: .36rem .56rem;
+  display: flex;
+  gap: .4rem;
+  max-width: 100%;
+  overflow: auto;
+  scrollbar-color: #957344 #3b2f22;
+}
+.campaign-wave {
+  display: grid;
+  align-content: start;
+  gap: .12rem;
+  min-width: min(16rem, 88%);
+  padding: .32rem .52rem;
+  background: #251d15;
+  border-inline-start: .19rem solid #e4bc73;
+  color: #efd7b1;
+}
+.campaign-wave strong { color: #ffdfa2; }
+.campaign-wave > div { font-size: .82rem; display: flex; flex-wrap: wrap; gap: .12rem .55rem; }
+.campaign-wave > small { color: var(--muted); font-size: .78rem; }
+.campaign-wave > small:empty { display: none; }
+.campaign-map { position: absolute; inset: 0; pointer-events: none; }
+.campaign-map canvas { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; }
+.campaign-map-flag {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  display: inline-flex;
+  align-items: center;
+  gap: .18rem;
+  z-index: 3;
+  transform: translate(calc(-100% - .28rem), -72%);
+  padding: .15rem .23rem;
+  color: #ffebc1;
+  background: #30241a;
+  border: 1px solid #cba368;
+  box-shadow: 0 .14rem .32rem #251a10a0;
+  font: 700 clamp(.62rem, 1vw, .81rem) / 1.1 var(--body);
+  white-space: nowrap;
+}
+.campaign-map-flag[data-flag-align="right"] { transform: translate(.28rem, -72%); }
+.campaign-map-flag i {
+  width: .84rem;
+  height: .68rem;
+  background: var(--army-color);
+  border-top: 1px solid #fff3c9ad;
+  clip-path: polygon(0 0, 100% 0, 76% 48%, 100% 100%, 0 100%);
+}
+.campaign-map-flag[data-route-status="draft"] { border-style: dashed; }
+.campaign-intelligence {
+  margin-block: .55rem;
+  padding: .55rem .65rem;
+  display: grid;
+  gap: .45rem;
+  border: 1px solid #846443;
+  background: #231b139e;
+  color: #ecd4aa;
+}
+.campaign-intelligence h3 { margin: 0 0 .19rem; color: #f5d69e; font: 800 1rem / 1.2 var(--serif); }
+.campaign-intelligence p, .campaign-intelligence ul { margin: .1rem 0; font-size: .88rem; }
+.campaign-intelligence ul { padding-inline-start: 1.2rem; }
+.campaign-staffing { padding: .48rem .55rem; margin-block: .42rem; border-left: .15rem solid #aa8554; color: #edd0a0; background: #312419; }
+.campaign-staffing p { margin: 0 0 .35rem; font-size: .88rem; }
+.campaign-roster-tools { margin-block: .45rem; color: #ead0a8; }
+@media (max-width: 820px) {
+  .campaign-receipt-actions button, .campaign-receipt-tabs button, .campaign-staffing button,
+  .campaign-roster-tools button, .campaign-postures button { min-height: 44px; }
+  .campaign-receipt-lead { flex-basis: 12rem; }
+  .campaign-receipt-line { align-items: center; }
+  .campaign-receipt-line button { min-height: 44px; }
+  .campaign-receipt-lines { max-height: 8.5rem; }
+  .map-fit .campaign-map-flag > span { display: none; }
+}

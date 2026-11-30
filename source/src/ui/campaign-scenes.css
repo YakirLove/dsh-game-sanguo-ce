@@ -1,0 +1,330 @@
+.campaign-title {
+  --vignette: #141c1d;
+  padding: 0 clamp(1rem, 4vw, 4.35rem) 2rem;
+  background: var(--vignette);
+}
+.campaign-title .title-landscape {
+  background:
+    linear-gradient(0deg, #11191a 1%, #11191a 12%, #11191aa6 34%, #26343322 71%, #161e2067),
+    var(--opening-art) center 25% / cover no-repeat;
+}
+.campaign-title .title-landscape canvas {
+  position: absolute;
+  inset: 1% auto 24% -18%;
+  width: 86%;
+  height: 75%;
+  object-fit: cover;
+  opacity: .33;
+  filter: saturate(.46) sepia(.25);
+  mix-blend-mode: soft-light;
+  mask-image: linear-gradient(90deg, #000 28%, transparent 88%);
+}
+.campaign-title .title-landscape::after {
+  background: linear-gradient(90deg, #111819f0, #182322bb 32%, transparent 65%, #12191a9e),
+    linear-gradient(180deg, #101819a6, transparent 33%, transparent 56%, #111819 94%);
+}
+.campaign-title .title-nav {
+  margin-inline: auto;
+  min-height: 4.2rem;
+  width: min(100%, 81rem);
+  border-bottom: 1px solid #ebd09c56;
+}
+.campaign-title .brand {
+  gap: .62rem;
+  font-size: .91rem;
+  letter-spacing: .14em;
+}
+.campaign-title .brand-seal { background: #773d31; color: #fae1ac; }
+.campaign-title .start-frame {
+  width: min(100%, 81rem);
+  display: block;
+  padding: 0;
+}
+.title-mast {
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: clamp(26rem, 55svh, 36rem);
+  isolation: isolate;
+}
+.campaign-title .title-copy { padding: 1.4rem 0; }
+.campaign-title .era-mark { color: #dfc392; font-size: .86rem; letter-spacing: .18em; }
+.campaign-title .title-copy h1 {
+  font-size: clamp(6.2rem, 10.4vw, 12rem);
+  font-weight: 900;
+  letter-spacing: -.11em;
+  color: #f4e0ac;
+  text-shadow: 0 .03em 0 #806346, 0 .07em .18em #0a1417;
+}
+.campaign-title .scenario-name {
+  font-size: clamp(1.45rem, 2.3vw, 2.6rem);
+  letter-spacing: .34em;
+  padding-block: .25em .6em;
+}
+.campaign-title .scenario-intro { color: #ead8ad; }
+.title-lead {
+  position: absolute;
+  inset: 0 1.4% 0 38%;
+  z-index: -1;
+  pointer-events: none;
+}
+.title-lead img {
+  width: 100%;
+  height: 110%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: drop-shadow(0 8px 22px #11121bda);
+  mask-image: linear-gradient(#000 74%, #000c 87%, transparent 100%);
+}
+.title-lead-caption {
+  position: absolute;
+  display: grid;
+  gap: .35rem;
+  justify-items: start;
+  bottom: 14%;
+  right: .3rem;
+  padding: .58rem 0 .58rem .83rem;
+  border-left: 1px solid #edcd91bc;
+  text-shadow: 0 2px 8px #0c1719, 0 1px 3px #111;
+}
+.title-lead-caption strong { font: 800 clamp(1.75rem, 2.8vw, 3.5rem) / 1.15 var(--serif); color: #ffe9b9; }
+.title-lead-caption > span:last-child { color: #eacdeb; font-size: .85rem; letter-spacing: .22em; }
+.campaign-title .faction-select {
+  position: relative;
+  padding: clamp(.55rem, 1.4vw, 1.05rem);
+  border-top: 1px solid #d9bc83;
+  border-bottom: 1px solid #846b4b;
+  background: linear-gradient(160deg, #412f23dc, #1a2323f2 65%);
+  box-shadow: 0 12px 32px #0a151598;
+}
+.campaign-title .title-factions { gap: clamp(.4rem, 1.5vw, 1.3rem); }
+.campaign-title .faction-card {
+  aspect-ratio: auto;
+  height: clamp(5.2rem, 11.5vw, 9.8rem);
+  outline: none;
+  background: linear-gradient(105deg, #201c18 4%, #302b26 50%, color-mix(in srgb, var(--accent) 38%, #272925));
+  border: 1px solid #9b805b;
+  border-radius: 0;
+  box-shadow: none;
+  transition: box-shadow .18s, border-color .18s;
+}
+.campaign-title .faction-portrait {
+  position: absolute;
+  right: 3%;
+  top: 4%;
+  width: auto;
+  height: 115%;
+  max-width: 65%;
+  object-fit: contain;
+  object-position: center top;
+  pointer-events: none;
+}
+.campaign-title .faction-card:hover, .campaign-title .faction-card.selected {
+  transform: none;
+  border-color: #f2d29a;
+  box-shadow: inset 0 -3px var(--accent), 0 0 0 1px #d2a6604d;
+}
+.campaign-title .faction-card:focus-visible { outline: 2px solid #ffe6ad; outline-offset: 2px; }
+.campaign-title .faction-nation {
+  border-color: #e8cca582;
+  background: color-mix(in srgb, var(--accent) 75%, #301e1a);
+  padding: .18rem .28rem;
+  left: .75rem;
+  top: .7rem;
+  color: #fff2d5;
+}
+.campaign-title .faction-caption { border: 0; padding-left: .82rem; bottom: .65rem; }
+.campaign-title .faction-caption span { color: #f2daaf; padding-top: .15rem; }
+.campaign-title .start-command { border: 0; padding: 0; margin-top: .78rem; }
+.campaign-title .start-command p { color: #efdbaf; }
+.campaign-title .start-buttons .gold { border-radius: 0; background: #e8c384; min-width: 8.9rem; }
+
+/* The field and the garrison use the same original city illustrations. */
+.overlay[data-battle-concealed] { background: #171e1e; }
+.dialog-reports:has(.battle-report) {
+  --report-offset: 0rem;
+  width: min(100%, 76rem);
+}
+.battle-report { background: #211f1b; border-color: #957657; }
+.battle-top { gap: .4rem 1rem; margin: .2rem .18rem .58rem; }
+.battle-top h3 { font-size: clamp(1.24rem, 2.1vw, 2rem); }
+.battle-top > span { text-align: right; }
+.battle-armies { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: .7rem; margin: .2rem 0 .48rem; }
+.battle-army {
+  min-height: 4.85rem;
+  padding: .16rem .56rem;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--army-color) 40%, #2c2420), #37292544);
+}
+.battle-army:nth-child(3) {
+  background: linear-gradient(-90deg, color-mix(in srgb, var(--army-color) 40%, #2c2420), #37292544);
+}
+.battle-army > div { display: grid; gap: .11rem; align-items: baseline; grid-template-columns: auto 1fr; }
+.battle-army small { grid-column: 1 / -1; }
+.battle-army .battle-morale { display: inline; font-size: inherit; }
+.battle-army .battle-strength { font-size: .92rem; white-space: nowrap; }
+.battle-strength b { font-size: 1.16em; font-variant-numeric: tabular-nums; color: #ffebbc; }
+.battle-army .battle-loss { grid-column: 2; grid-row: 3; justify-self: end; }
+.battle-army:nth-child(3) > div { grid-template-columns: 1fr auto; }
+.battle-army:nth-child(3) .battle-strength { grid-row: 2; grid-column: 1; }
+.battle-army:nth-child(3) .battle-loss { grid-row: 3; grid-column: 1; justify-self: start; }
+.battle-stage { background: #645940; border: 1px solid #c8a67588; overflow: hidden; }
+#battlefield { width: 100%; height: clamp(16rem, 36svh, 25rem); aspect-ratio: auto; border: 0; }
+.battle-city-label {
+  position: absolute;
+  top: .55rem;
+  left: .65rem;
+  padding: .24rem .47rem;
+  border-left: 2px solid #d4ad6c;
+  background: #202625e5;
+  color: #fff1c8;
+  font: 700 .95rem / 1.3 var(--serif);
+}
+.battle-city-label span { color: #e6c699; font: 600 .72rem / 1.3 system-ui; margin-left: .24rem; }
+.battle-outcome {
+  position: absolute;
+  bottom: .6rem;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  padding: .36rem .78rem;
+  translate: -50% 0;
+  white-space: nowrap;
+  color: #ffedbc;
+  background: #1f2522f5;
+  border: 1px solid #d8ab65;
+  box-shadow: 0 3px 8px #0b1211c4;
+  font: 750 clamp(1.05rem, 1.7vw, 1.6rem) / 1.15 var(--serif);
+}
+.battle-outcome[data-capture-cue] { animation: reveal-standard .45s ease-out both; }
+@keyframes reveal-standard {
+  from { opacity: .4; transform: translateY(.6rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Victory and defeat both retain a route back to the deciding report. */
+.dialog-end { width: min(100%, 55rem); }
+.campaign-ending {
+  display: grid;
+  isolation: isolate;
+  position: relative;
+  align-items: center;
+  min-height: clamp(14rem, 31svh, 21.8rem);
+  margin-bottom: .65rem;
+  text-align: left;
+  padding: .8rem clamp(1rem, 4vw, 2rem);
+  overflow: hidden;
+  border-bottom: 1px solid #ac8358;
+  background:
+    linear-gradient(90deg, #31281bf5, #303127bd 48%, #4f473641),
+    linear-gradient(0deg, #27251dee, transparent 78%),
+    var(--ending-art) center 43% / cover;
+}
+.campaign-ending[data-ending='lost'] {
+  background:
+    linear-gradient(90deg, #1e272af7, #202a2fca 48%, #2531305c),
+    linear-gradient(0deg, #151f25f0, transparent 74%),
+    var(--ending-art) center 43% / cover;
+}
+.ending-illustration {
+  position: absolute;
+  inset: -4% 0 0 36%;
+  z-index: -1;
+  mask-image: linear-gradient(#000 42%, #000c 78%, transparent);
+}
+.ending-illustration img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: right bottom;
+  filter: drop-shadow(0 6px 21px #0d1818d0);
+}
+[data-ending='lost'] .ending-illustration img { filter: saturate(.48) brightness(.77) drop-shadow(0 6px 16px #0d1818b8); }
+.ending-title h3 { font-size: clamp(2.85rem, 6.5vw, 5.15rem); margin-block: .24em .18em; text-shadow: 0 4px 13px #182326; }
+.ending-title p { color: #e4cba4; letter-spacing: .15em; }
+.ending-verdict { color: #fff1c7; font-weight: 700; }
+.ending-count { width: fit-content; padding: .28rem .48rem; border-block: 1px solid #d4a66c9c; }
+.ending-last-stand { display: grid; gap: .34rem; padding: .72rem .86rem; border-left: 2px solid #b08055; background: #201d19; }
+.ending-last-stand h4 { margin: 0; color: #f3d399; font: 800 1.3rem / 1.24 var(--serif); }
+.ending-last-stand p { color: #ebd1aa; line-height: 1.43; font-size: .93rem; }
+.ending-last-stand strong, .ending-last-stand .ending-broken-route { color: #ffd69a; }
+.ending-last-stand .ending-white-cities, .ending-assets { color: #d1b591; font-size: .81rem; }
+.ending-assets { padding: .56rem .15rem .08rem; border-top: 1px solid #9e80527d; }
+.ending-assets summary { width: fit-content; cursor: pointer; }
+.ending-assets p { padding-top: .35rem; }
+
+@media (max-height: 640px) and (orientation: landscape) {
+  .campaign-title .title-nav { min-height: 3rem; }
+  .title-mast { min-height: 16rem; }
+  .campaign-title .title-copy h1 { font-size: clamp(4.1rem, 8vw, 6.1rem); }
+  .battle-army { min-height: 3.5rem; }
+  .battle-armies { margin-block: .15rem .32rem; }
+  .battle-army .portrait-slot { width: 3.1rem; }
+  .battle-top { margin-block: 0 .26rem; }
+  #battlefield { height: clamp(7.1rem, 34svh, 13rem); }
+}
+@media (max-width: 620px) {
+  .campaign-title { padding-inline: .75rem; }
+  .campaign-title .title-nav { min-height: 3.7rem; }
+  .campaign-title .title-landscape { background-position: 63% 25%; }
+  .campaign-title .title-landscape::after { background: linear-gradient(0deg, #12191a 6%, #12191acf 41%, #181f2170, #161e21a6); }
+  .campaign-title .title-copy h1 { font-size: clamp(4.8rem, 18.2vw, 7rem); }
+  .title-mast { min-height: clamp(24rem, 55svh, 31rem); align-items: end; }
+  .campaign-title .title-copy { padding-block: 1rem 1.3rem; }
+  .campaign-title .era-mark { font-size: .76rem; }
+  .campaign-title .scenario-intro { font-size: .84rem; }
+  .title-lead { inset: 2% -6% 15% 19%; }
+  .title-lead img { height: 100%; object-position: top right; mask-image: linear-gradient(#000 41%, #0008 75%, transparent); }
+  .title-lead-caption { display: none; }
+  .campaign-title .faction-card { height: 6.55rem; }
+  .campaign-title .faction-portrait { height: 92%; max-width: 74%; top: 4%; right: 0; }
+  .campaign-title .faction-nation { left: .38rem; top: .4rem; font-size: .83rem; }
+  .campaign-title .faction-caption { padding: .65rem .4rem .29rem; bottom: 0; background: linear-gradient(transparent, #161814ed 52%); }
+  .campaign-title .faction-caption strong { font-size: 1.03rem; }
+  .campaign-title .faction-caption span { font-size: .72rem; }
+  .campaign-title .start-buttons { margin-left: auto; }
+  .battle-army { min-height: 4.15rem; padding-inline: .2rem; gap: .36rem; }
+  .battle-armies { gap: .25rem; }
+  .battle-army .battle-strength { font-size: .78rem; }
+  .battle-army .portrait-slot, .battle-army .empty-army { width: 2.45rem; flex: 0 0 2.45rem; }
+  #battlefield { height: clamp(11rem, 28svh, 15rem); }
+  .battle-outcome { bottom: .34rem; }
+  .battle-city-label { top: .35rem; left: .35rem; }
+  .ending-title h3 { font-size: clamp(2.5rem, 11vw, 3.55rem); }
+}
+@media (max-width: 430px) {
+  .battle-army > div, .battle-army:nth-child(3) > div { grid-template-columns: minmax(0, 1fr); }
+  .battle-army:nth-child(3) .battle-strength { grid-row: auto; grid-column: 1; }
+  .battle-army .battle-loss, .battle-army:nth-child(3) .battle-loss {
+    grid-row: auto;
+    grid-column: 1;
+    justify-self: start;
+    min-height: 0;
+  }
+  .battle-army:nth-child(3) .battle-loss { justify-self: end; }
+  .battle-army .battle-loss:empty { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .campaign-title .faction-card { transition: none; }
+  .battle-outcome[data-capture-cue] { animation: none; }
+}
+
+:is(.map-zoom .small, .city-entry-title a).home-road-warning {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #d49a68;
+  background: #522d24;
+  color: #ffdfb1;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.city-entry-title .home-road-warning { padding: .15rem .43rem; font-size: .85rem; }
+.home-road-warning:hover { filter: brightness(1.2); }
+.city-neighbors:focus-visible { outline: 1px solid #d49a68; outline-offset: .15rem; }
